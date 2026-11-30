@@ -1,6 +1,6 @@
 """Regra didática de concentração por emissor, em pontos percentuais."""
 
-LIMITE_PCT = 25
+LIMITE_PCT = 20
 
 
 def classificar(exposicao_pct: float | None, limite_pct: float = LIMITE_PCT) -> str:
